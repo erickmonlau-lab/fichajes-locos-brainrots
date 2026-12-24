@@ -1,0 +1,9 @@
+*.blend1
+*.npz
+*.log
+__pycache__/
+metodo/trellis/*-fin-*.png
+metodo/trellis/*-cabeza-*.png
+metodo/trellis/*-cuerpo-*.png
+metodo/trellis/*.blend
+metodo/trellis/*.glb
